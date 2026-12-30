@@ -1,7 +1,7 @@
 {
-  "name": "M1 · 4 Estrategias",
-  "short_name": "M1 · 4E",
-  "description": "Pronóstico y carga de sorteos en M1 con 4 estrategias (Top 6)",
+  "name": "M1",
+  "short_name": "M1",
+  "description": "h",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
